@@ -2,7 +2,7 @@
 
 [Open the vineyard simulator](https://cyborg-ai-git.github.io/evobacco-ai-simulator/)
 
-Drive the tracked grape harvester between the vines. Select **Simulate** to follow a Pinot harvest from the first cut to the last delivery. Select **Cutter** to watch the cutting head and cradle, or **Crate** to watch the bunches settle.
+Drive the tracked grape harvester between the vines. Select **Simulate** to follow a Pinot harvest from the first cut to the last delivery. Select **Director** for the animated camera cuts from the Blender scene, **Cutter** to watch the cutting head and cradle, or **Crate** to watch the bunches settle.
 
 ## Controls
 
@@ -28,4 +28,4 @@ The automatic demonstration uses a measured animation sequence from the EvoBacco
 
 ## Credits and license
 
-EvoBacco AI by Cyborg AI. [CC BY-NC-ND 4.0 International](LICENSE.txt) applies to the original simulator materials. Third-party components retain their own licenses. The ground uses [Dry Mud Field 001](https://polyhaven.com/a/dry_mud_field_001) from Poly Haven (CC0). Built with [egui](https://github.com/emilk/egui) and [wasm-bindgen](https://github.com/wasm-bindgen/wasm-bindgen).
+EvoBacco AI by Cyborg AI. [CC BY-NC-ND 4.0 International](LICENSE.txt) applies to the original simulator materials. Third-party components retain their own licenses. The web renderer uses the scene’s original studio panorama, display artwork and sampled material parameters. Reflections, transparent surfaces, grape deformations and shadows are real-time approximations. The ground uses [Dry Mud Field 001](https://polyhaven.com/a/dry_mud_field_001) from Poly Haven (CC0). Built with [egui](https://github.com/emilk/egui) and [wasm-bindgen](https://github.com/wasm-bindgen/wasm-bindgen).
